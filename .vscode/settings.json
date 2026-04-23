@@ -1,0 +1,8 @@
+{
+    "python.defaultInterpreterPath": "/Users/kaiyu.lee/csdk_1/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "terminal.integrated.env.osx": {
+        "VIRTUAL_ENV": "/Users/kaiyu.lee/csdk_1",
+        "PATH": "/Users/kaiyu.lee/csdk_1/bin:${env:PATH}"
+    }
+}
